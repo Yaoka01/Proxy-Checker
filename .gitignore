@@ -1,0 +1,8 @@
+
+# build outputs
+.gradle/
+build/
+app/build/
+local.properties
+# native core is cloned by CI (see README)
+app/src/main/jni/hev-socks5-tunnel/

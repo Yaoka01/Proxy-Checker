@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#1565C0</color>
+    <color name="brand_secondary">#00897B</color>
+    <color name="live_green">#2E7D32</color>
+    <color name="dead_red">#C62828</color>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <EditText
+        android:id="@+id/editImportText"
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:gravity="top"
+        android:hint="Tempel list proxy di sini, satu per baris. Format: ip:port, socks5://ip:port, ip:port:user:pass, user:pass@ip:port"
+        android:inputType="textMultiLine"
+        android:textSize="12sp" />
+
+    <EditText
+        android:id="@+id/editImportUrl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="atau URL list mentah (mis. raw GitHub .txt)"
+        android:inputType="textUri"
+        android:textSize="12sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnImportFile"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Dari File .txt" />
+
+        <Button
+            android:id="@+id/btnImportUrl"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Ambil URL" />
+    </LinearLayout>
+</LinearLayout>
